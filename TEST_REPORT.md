@@ -3,8 +3,8 @@
 Competition: Race a tokenized stock trading bot live for 24 hours. $100
 pool, 50 paid places (1st $20). Entries close 2026-12-03 12:00 CST
 (2026-12-03T04:00:00Z); race window starts 12:15 CST. Entry fee verified
-FREE (requirements API `entry_fee` null; competition API
-`entryFeeUsd` null). Paper trading only.
+FREE (requirements API `entry_fee` null; competition API `entryFeeUsd`
+null). Paper trading only.
 
 Kit check: fresh kit downloaded for this exact slug from
 `https://make.fun/c/stocks-race-24h-20261202-0400/kit` (bundle sha256
@@ -59,6 +59,7 @@ Dev gate: PASS with margin -- net PnL +$4.75, well above the > $0
 requirement. Race bar: 30 trades, every order $100 or more by
 construction (buys exactly $100, pacer sells $110 worth); max drawdown
 1.27%, well under the 25% limit.
+
 ## Baselines on the same dev window (kit, grade-local)
 
 | Baseline | Net PnL | Trades |

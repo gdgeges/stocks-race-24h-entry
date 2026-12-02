@@ -52,6 +52,7 @@
 // Money is paper money only. Nothing here trades for real.
 
 import { runBars, type BarsState, type Batch, type BuyInput, type SellInput } from './vendor/makefun-bars.ts';
+
 // Target position, in basis points of equity.
 const TARGET_BPS = 9000n;
 // One buy slice, in micro-USDC ($100).
